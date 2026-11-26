@@ -164,3 +164,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 36a2ee0162fea0540bc7b46f34c3398d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::gem
+  gemSound: {fileID: 8300000, guid: f92d12cf4b099e74c879041d7792ded3, type: 3}

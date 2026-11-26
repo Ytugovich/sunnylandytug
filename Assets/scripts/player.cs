@@ -2,6 +2,12 @@ using UnityEngine;
 
 public class player : MonoBehaviour
 {
+    [Header("Звуки игрока")]
+    public AudioSource playerAudio;
+    public AudioClip jumpSound; //звук прыжка
+    public AudioClip walkSound;//звук ходьбы
+    public AudioClip shootSound;//звук стрельбы
+
     [Header("Настройка движения")]
     public float speed = 5f; //Скорость бега
     public float jumpForce = 12f; //Сила прыжка
@@ -26,6 +32,8 @@ public class player : MonoBehaviour
     public bool JumpSpiked; //переменная укололись ли мы
 
     
+
+    
     
 
     void Start()
@@ -34,6 +42,8 @@ public class player : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         // Находим компоненты аниматора
         anim = GetComponent<Animator>();
+        //Находим компонет звука игрока
+        playerAudio = GetComponent<AudioSource>();
 
         
         
@@ -70,6 +80,7 @@ public class player : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.Space) && isGrounded)
         {
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
+            playerAudio.PlayOneShot(jumpSound);
         }
 
         if (anim != null)

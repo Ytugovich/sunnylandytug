@@ -4,6 +4,8 @@ public class gem : MonoBehaviour
 {
     private int gemValue = 1; // сколько очков даёт
 
+    public AudioClip gemSound;
+
 
     // срабатывает, когда сковозь гем проходит другой колайдер (игрок)
     private void OnTriggerEnter2D(Collider2D collision)
@@ -16,6 +18,7 @@ public class gem : MonoBehaviour
             {
                 coinManager.instance.AddCoins(gemValue);
             }
+            AudioSource.PlayClipAtPoint(gemSound, Camera.main.transform.position);
             //2. когда подбираем монетку она уничтожается (уничтожить объект)
             Destroy(gameObject);
 
