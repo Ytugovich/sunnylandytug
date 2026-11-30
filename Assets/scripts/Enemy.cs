@@ -4,6 +4,8 @@ public class Enemy : MonoBehaviour
 {
     public int health;
 
+    public int damage;
+
     public static Enemy instance;
 
 
@@ -20,4 +22,11 @@ public class Enemy : MonoBehaviour
         }
     }
 
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.tag == "Player") // проверяем коснулся ли персонаж по тэгу Player
+        {
+            collision.GetComponent<health>().TakeDamage(damage);
+        }
+    }
 }

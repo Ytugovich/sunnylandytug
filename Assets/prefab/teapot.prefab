@@ -152,3 +152,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::enemyTeapot
   health: 5
+  damage: 1
+  groundLayer:
+    serializedVersion: 2
+    m_Bits: 8

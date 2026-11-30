@@ -6,7 +6,7 @@ public class player : MonoBehaviour
     public AudioSource playerAudio;
     public AudioClip jumpSound; //звук прыжка
     public AudioClip walkSound;//звук ходьбы
-    public AudioClip shootSound;//звук стрельбы
+    
 
     [Header("Настройка движения")]
     public float speed = 5f; //Скорость бега
@@ -110,4 +110,5 @@ public class player : MonoBehaviour
             Gizmos.DrawWireSphere(groundCheck.position, groundCheckRadius);
         }
     }
+    
 }
