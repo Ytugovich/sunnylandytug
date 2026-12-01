@@ -8,11 +8,19 @@ public class PlayerRespawn : MonoBehaviour
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
+        respawnPoint = transform.position;
     }
 
-    // Update is called once per frame
-    void Update()
+    public void Respawn()
     {
-        
+        transform.position = respawnPoint;
+        if(rb != null)
+        {
+            rb.linearVelocity = Vector3.zero;
+        }
+    }
+    public void SetCheckpoint(Vector3 newposition)
+    {
+        respawnPoint = newposition;
     }
 }
