@@ -39,4 +39,9 @@ public class platformMove : MonoBehaviour
     {
         collision.transform.SetParent(null);
     }
+    private void OnDrawGizmos()
+    {
+       Gizmos.color = Color.green;
+        Gizmos.DrawLine(startP.position, finishP.position);
+    }
 }

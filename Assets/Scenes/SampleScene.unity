@@ -1782,8 +1782,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1178968878}
-  - component: {fileID: 1178968877}
   - component: {fileID: 1178968879}
+  - component: {fileID: 1178968877}
   m_Layer: 3
   m_Name: platform
   m_TagString: Untagged
@@ -1855,11 +1855,11 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -1.0918865, y: -0.31699944}
+  m_Offset: {x: -1.0918865, y: -0.3406787}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -1869,7 +1869,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 4.005619, y: 0.13118744}
+  m_Size: {x: 4.005619, y: 0.09707737}
   m_EdgeRadius: 0
 --- !u!1 &1180762353
 GameObject:
@@ -7970,7 +7970,7 @@ Transform:
   m_GameObject: {fileID: 1790907063}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 50.08039, y: 16.30198, z: 0}
+  m_LocalPosition: {x: 50.08039, y: 14.80198, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
