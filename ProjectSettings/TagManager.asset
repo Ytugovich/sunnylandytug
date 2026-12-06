@@ -6,6 +6,7 @@ TagManager:
   tags:
   - bullet
   - enemy
+  - Boss
   layers:
   - Default
   - TransparentFX

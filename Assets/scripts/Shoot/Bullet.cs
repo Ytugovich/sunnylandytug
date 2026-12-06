@@ -47,6 +47,15 @@ public class Bullet : MonoBehaviour
         if (collision.CompareTag("enemy"))
         {
             collision.GetComponent<enemyTeapot>().takeDamage(damageValue);
+            
+
+            Destroy(gameObject);
+
+        }
+        if (collision.CompareTag("Boss"))
+        {
+            collision.GetComponent<IronBoss>().takeDamage(damageValue);
+
 
             Destroy(gameObject);
 

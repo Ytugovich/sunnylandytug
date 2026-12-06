@@ -7,11 +7,6 @@ public class enemyTeapot : MonoBehaviour
     public int damage = 1;
     public static enemyTeapot instance;
 
-    
-
-
-    public LayerMask groundLayer;
-
     void Start()
     {
         

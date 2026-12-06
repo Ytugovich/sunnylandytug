@@ -40,7 +40,7 @@ public class player : MonoBehaviour
     {
         //Находим компонент физики один раз при старте
         rb = GetComponent<Rigidbody2D>();
-        // Находим компоненты аниматора
+        // Находим компоненты аниматора 
         anim = GetComponent<Animator>();
         //Находим компонет звука игрока
         playerAudio = GetComponent<AudioSource>();

@@ -25,7 +25,7 @@ public class Shooting : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.R)&&Time.time >= nextFireTime)
         {
             Instantiate(Bullet, shootpos.transform.position, transform.rotation);
-            nextFireTime = Time.time;
+            nextFireTime = Time.time + fireRate;
             shotaud.PlayOneShot(shootingSound);
         }
     }
