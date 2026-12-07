@@ -13,6 +13,8 @@ public class IronBoss : MonoBehaviour
     public Transform ThirdPoint;
     public Transform FourthPoint;
 
+    
+
 
     public float speed = 2f;
     private Vector3 targPos;
@@ -51,26 +53,14 @@ public class IronBoss : MonoBehaviour
     }
     public void Escape ()
     {
-        targPos = SecondPoint.position;
-        
+        targPos = FourthPoint.position;
         transform.position = Vector3.MoveTowards(transform.position, targPos, speed * Time.deltaTime);
-        if (transform.position == targPos)
-        {
-            if (targPos == SecondPoint.position)
-            {
-                targPos = ThirdPoint.position;
-            }
-        }
-        transform.position = Vector3.MoveTowards(transform.position, targPos, speed * Time.deltaTime);
-        if (transform.position == targPos)
-        {
-            if (targPos == ThirdPoint.position)
-            {
-                targPos = FourthPoint.position;
-            }
-        }
-        transform.position = Vector3.MoveTowards(transform.position, targPos, speed * Time.deltaTime);
+        transform.localScale = new Vector3(-Mathf.Abs(transform.localScale.x), transform.localScale.y, transform.localScale.z);
+
+
+
     }
+
 }
     
 

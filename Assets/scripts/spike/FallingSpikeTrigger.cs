@@ -2,25 +2,20 @@ using UnityEngine;
 
 public class FallingSpikeTrigger : MonoBehaviour
 {
+    public float fallGravity = 2f;
 
-
-
-
-
-
-    public bool floa = false;
-
-
-    public void OnTriggerEnter2D(Collider2D collision)
+    public GameObject fallingS;
+    void Start()
     {
-        
-        if (collision.tag == "Player")
+         Rigidbody2D rb = GetComponent<Rigidbody2D>();
+         rb.gravityScale = fallGravity;
+    }
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Player"))
         {
-            bool floa = true;
+            fallingS.GetComponent<Rigidbody2D>().gravityScale = fallGravity;
         }
-
-
-
     }
 
 }
